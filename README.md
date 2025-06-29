@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Leonardo
 - 👀 I’m interested in system neuroscience and signal processing
-- 🌱 I’m currently learning C/Phyton, SQL, HTML/CSS/JS, and Swift
+- 🌱 I’m currently learning C/Phyton, R, SQL, HTML/CSS/JS, and Swift
 - 💞️ I’m looking for a PhD in Neuroscience
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/leonardogenero/)
 - 😄 Pronouns: he/him
