@@ -1,7 +1,6 @@
 - 👋 Hi, I’m Leonardo
 - 👀 I’m interested in system neuroscience and signal processing
-- 🌱 I’m currently learning data analysis in Phyton and R
-- 💞️ I’m applying to a PhD program in Neuroscience
+- 🌱 I’m currently learning ephys data analysis
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/leonardogenero/)
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: co-founder of the sailing garments brand [Caketussy®](https://instagram.com/caketussy)
